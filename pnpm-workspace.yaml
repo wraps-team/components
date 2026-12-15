@@ -2,6 +2,18 @@
 overrides:
   '@types/react': '19.1.2'
   '@types/react-dom': '19.1.2'
+  # Transitive security floors (Dependabot). Each is the first patched version.
+  # Ranges are capped at the current major so no consumer jumps a major.
+  undici: '>=7.30.1 <8'
+  body-parser: '>=2.4.0 <3'
+  systeminformation: '>=5.33.16 <6'
+  cross-spawn: '>=7.1.1 <8'
+  postcss: '>=8.5.23 <9'
+  sharp: '>=0.35.5 <0.36'
+  hono: '>=4.13.16 <5'
+  '@hono/node-server': '>=2.1.6 <3'
+  fast-uri: '>=3.1.9 <4'
+  qs: '>=6.16.1 <7'
 
 # Dependency build scripts must be decided explicitly (pnpm 11 fails the
 # install otherwise). sharp is Next's image optimizer; msw is a shadcn CLI
